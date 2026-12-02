@@ -1,4 +1,4 @@
-**Reviewer:** Xiaoshi Tian
+**Reviewer:** Xiaoshi Tan (Bella)
 
 Repository reviewed: Depth Anything V2:https://github.com/DepthAnything/Depth-Anything-V2.git
 
